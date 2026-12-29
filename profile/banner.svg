@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+<title id="title">StrawHat Studio · Independent games</title>
+<rect width="1200" height="270" rx="22" fill="#08291e"/>
+<g fill="#a2f5ac" transform="translate(78 61) scale(7)">
+<path d="M7 3h10v2h2v3h2v6H3V8h2V5h2zM1 15h22v2h2v2H-1v-2h2z"/>
+<path fill="#26b87b" d="M3 11h18v3H3zM-1 19h26v1H-1z"/>
+</g>
+<text x="314" y="146" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="80" letter-spacing="-3" fill="#edfff1">StrawHat Studio</text>
+<text x="320" y="198" font-family="DejaVu Sans, sans-serif" font-size="21" letter-spacing="7" fill="#8fe9ae">INDEPENDENT GAMES</text>
+<path stroke="#3baf78" stroke-width="3" fill="none" d="M967 270v-38h42v-38h42v-38h42v-38h42V80h65"/>
+</svg>
